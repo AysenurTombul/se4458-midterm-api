@@ -5,7 +5,7 @@ This repository contains the backend implementation for a short-term stay applic
 
 ## 🔗 Project Deliverables
 - **Deployed Swagger URL:** [https://aysenurmidterm.ew.r.appspot.com/docs](https://aysenurmidterm.ew.r.appspot.com/docs)
-- **Project Presentation Video:** [INSERT_YOUR_VIDEO_LINK_HERE]
+- **Project Presentation Video:** [[https://youtu.be/Z9BhgnRytgA](https://youtu.be/Z9BhgnRytgA)]
 
 ## 🏗️ Design & Architecture
 The API is built using modern backend technologies and adheres strictly to service-oriented principles (SOA):
