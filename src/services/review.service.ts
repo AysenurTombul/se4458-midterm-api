@@ -2,6 +2,21 @@ import prisma from "../lib/prisma";
 import { ReviewInput } from "../schemas/review.schema";
 import { AppError } from "../utils/errors";
 
+export const getReviewsByListing = async (listingId: string) => {
+  return prisma.review.findMany({
+    where: { listingId },
+    include: {
+      guest: {
+        select: {
+          id: true,
+          fullName: true
+        }
+      }
+    },
+    orderBy: { createdAt: "desc" }
+  });
+};
+
 export const reviewStay = async (guestId: string, input: ReviewInput) => {
   const booking = await prisma.booking.findUnique({
     where: { id: input.bookingId },

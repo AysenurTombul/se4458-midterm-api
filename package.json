@@ -13,6 +13,7 @@
     "gateway": "tsx gateway/server.ts"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
     "@prisma/client": "^5.21.1",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",

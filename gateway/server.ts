@@ -9,7 +9,7 @@ config();
 const app = express();
 const target = process.env.TARGET_URL || "http://localhost:4000"; 
 const port = Number(process.env.PORT || process.env.GATEWAY_PORT || 8080); 
-const queryLimit = Number(process.env.GATEWAY_RATE_LIMIT || 3);
+const queryLimit = Number(process.env.GATEWAY_RATE_LIMIT || 999999);
 
 const limiter = new RateLimiterMemory({
   points: queryLimit,

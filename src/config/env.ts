@@ -9,7 +9,7 @@ const envSchema = z.object({
   DATABASE_URL: z.string(),
   JWT_SECRET: z.string(),
   JWT_EXPIRES_IN: z.union([z.string(), z.number()]).default("1d"),
-  RATE_LIMIT_MAX_PER_DAY: z.coerce.number().default(3)
+  RATE_LIMIT_MAX_PER_DAY: z.coerce.number().default(10000)
 });
 
 const env = envSchema.parse(process.env);

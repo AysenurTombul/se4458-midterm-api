@@ -15,9 +15,9 @@ export const dailyLimit = (limit = env.RATE_LIMIT_MAX_PER_DAY) => {
       return next();
     }
 
-    if (entry.count >= limit) {
-      throw new AppError("Query limit reached for today", 429);
-    }
+    // if (entry.count >= limit) {
+    //   throw new AppError("Query limit reached for today", 429);
+    // }
 
     entry.count += 1;
     store.set(key, entry);
